@@ -32,7 +32,7 @@ Projeto criado do zero para praticar:
 - PostgreSQL.
 - Git.
 
-### Manutex PitStop Manager
+### PitStop Manager
 
 Projeto autoral em evolução para gestão de oficinas e processos de manutenção.
 
