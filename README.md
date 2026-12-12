@@ -1,17 +1,17 @@
 # Olá, eu sou o Matheus 👋
 
-Sou estudante de Análise e Desenvolvimento de Sistemas na Universidade de Taubaté e estou construindo minha trajetória como desenvolvedor Java Backend.
+Sou estudante de Administração na ETEP Centro Universiterio na cidade de São José dos Campos, SP e estou construindo minha trajetória como Analista de Dados.
 
-Atualmente, estou consolidando meus fundamentos em Java e aprofundando meus estudos em Spring Boot, PostgreSQL, APIs REST, Git e boas práticas de desenvolvimento.
+Atualmente, estou consolidando meus fundamentos em Python e aprofundando meus estudos em Pandas, Numpy, Streamlit, PostgreSQL, MySQL, APIs REST, Git e boas práticas de desenvolvimento.
 
 ## Sobre mim
 
-- 🎓 Estudante de Análise e Desenvolvimento de Sistemas
-- ☕ Foco atual: Java Backend
-- 🌱 Estudando: Spring Boot, APIs REST, PostgreSQL e testes
-- 🧩 Experiência anterior em ambientes industriais e operações críticas
+- 🎓 Estudante de Administração
+- ☕ Foco atual: Analista de Dados
+- 🌱 Estudando: Pandas, Scikit-learn, PostgreSQL, PowerBI, Django
+- 🧩 Experiência anterior no setor automotivo como tecníco e vendas
 - 🛠️ Construindo e evoluindo projetos autorais
-- 🎯 Objetivo: atuar como Desenvolvedor Java Júnior
+- 🎯 Objetivo: Analista de Dados
 
 ## Projetos em destaque
 
@@ -44,8 +44,22 @@ Projeto de estudo voltado à organização de módulos, regras de negócio e arq
 
 ## Tecnologias
 
+### Dados
+
+- Excel
+- PowerBI
+- Banco de dados
+- Python
+- Pandas
+- Scikit-learn
+- NumPy
+- Streamlit
+
 ### Backend
 
+- Python
+- Django
+- FastAPI
 - Java
 - Spring Boot
 - Spring Data JPA
@@ -60,6 +74,7 @@ Projeto de estudo voltado à organização de módulos, regras de negócio e arq
 - Maven
 - Postman
 - IntelliJ IDEA
+- PyCharm
 
 ### Em estudo
 
@@ -71,10 +86,10 @@ Projeto de estudo voltado à organização de módulos, regras de negócio e arq
 
 ## Formação
 
-- Análise e Desenvolvimento de Sistemas — Universidade de Taubaté
+- Administração - ETEP Centro Universitario
 - Formação complementar em Java e desenvolvimento backend
 
 ## Contato
 
-- LinkedIn: https://www.linkedin.com/in/matheus-zani7
+- LinkedIn: https://www.linkedin.com/in/matheus-zani22
 - E-mail: matheuszani.dev@gmail.com
