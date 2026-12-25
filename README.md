@@ -92,4 +92,4 @@ Projeto de estudo voltado à organização de módulos, regras de negócio e arq
 ## Contato
 
 - LinkedIn: https://www.linkedin.com/in/matheus-zani22
-- E-mail: matheuszani.dev@gmail.com
+- E-mail: matheuszani.tec@gmail.com
